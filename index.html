@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RejuvaSculpt Pro™ - Sculpez Votre Visage en 15 Minutes | -50% Aujourd'hui</title>
+    <meta name="description" content="Découvrez RejuvaSculpt Pro™, l'appareil révolutionnaire qui sculpte et raffermit votre visage en seulement 15 minutes. Technologie microcourants + LED. Résultats visibles dès 7 jours. Offre limitée -50%">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header avec promo urgente -->
+    <div class="promo-bar">
+        <div class="container">
+            <p><i class="fas fa-fire"></i> <strong>OFFRE FLASH :</strong> -50% sur RejuvaSculpt Pro™ | Plus que <span id="countdown">47</span> unités disponibles!</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>RejuvaSculpt <span>Pro™</span></h2>
+            </div>
+            <div class="nav-links">
+                <a href="#benefits">Avantages</a>
+                <a href="#how-it-works">Comment ça marche</a>
+                <a href="#testimonials">Témoignages</a>
+                <a href="#order" class="cta-nav">Commander</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Sculptez et Raffermissez Votre Visage en <span class="highlight">15 Minutes</span></h1>
+                    <p class="hero-subtitle">Découvrez la technologie révolutionnaire qui transforme votre peau :</p>
+                    <ul class="hero-benefits">
+                        <li><i class="fas fa-check-circle"></i> <strong>Microcourants avancés</strong> - Lifting naturel instantané</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Lumière LED thérapeutique</strong> - Stimule la production de collagène</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Massage thermique</strong> - Active la circulation sanguine</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Résultats visibles dès 7 jours</strong> - Garantie satisfait ou remboursé</li>
+                    </ul>
+                    
+                    <div class="price-section">
+                        <div class="price-old">Prix normal: <span>298€</span></div>
+                        <div class="price-new">Aujourd'hui seulement: <span>149€</span></div>
+                        <div class="savings">Vous économisez 149€ (50%)</div>
+                    </div>
+                    
+                    <div class="cta-buttons">
+                        <button class="btn-primary" onclick="scrollToOrder()"><i class="fas fa-shopping-cart"></i> Commander Maintenant - 149€</button>
+                        <p class="guarantee"><i class="fas fa-shield-alt"></i> Garantie 30 jours satisfait ou remboursé</p>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="product-showcase">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&h=500&fit=crop" alt="RejuvaSculpt Pro en action" class="main-product">
+                        <div class="floating-badge">-50%</div>
+                        <div class="features-mini">
+                            <span><i class="fas fa-bolt"></i> Microcourants</span>
+                            <span><i class="fas fa-lightbulb"></i> LED</span>
+                            <span><i class="fas fa-thermometer-half"></i> Thermique</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problème/Solution -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="section-header">
+                <h2>Vous en avez assez de ces problèmes ?</h2>
+            </div>
+            
+            <div class="problems-grid">
+                <div class="problem-item">
+                    <i class="fas fa-frown"></i>
+                    <h3>Rides et ridules</h3>
+                    <p>Qui vous vieillissent prématurément</p>
+                </div>
+                <div class="problem-item">
+                    <i class="fas fa-arrow-down"></i>
+                    <h3>Peau relâchée</h3>
+                    <p>Ovale du visage qui perd sa fermeté</p>
+                </div>
+                <div class="problem-item">
+                    <i class="fas fa-tired"></i>
+                    <h3>Teint terne</h3>
+                    <p>Manque d'éclat et de vitalité</p>
+                </div>
+                <div class="problem-item">
+                    <i class="fas fa-euro-sign"></i>
+                    <h3>Traitements coûteux</h3>
+                    <p>Injections et soins en institut</p>
+                </div>
+            </div>
+            
+            <div class="solution">
+                <h3>RejuvaSculpt Pro™ est LA solution</h3>
+                <p>Un appareil professionnel qui vous offre les résultats d'un institut de beauté, dans le confort de votre maison, pour moins de 150€.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages clés -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pourquoi RejuvaSculpt Pro™ est révolutionnaire ?</h2>
+                <p>4 technologies avancées dans un seul appareil</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Microcourants EMS</h3>
+                    <p><strong>Lifting instantané naturel</strong></p>
+                    <ul>
+                        <li>Stimule les muscles faciaux</li>
+                        <li>Raffermit l'ovale du visage</li>
+                        <li>Réduit les rides d'expression</li>
+                        <li>Améliore la tonicité cutanée</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Lumière LED Rouge</h3>
+                    <p><strong>Régénération cellulaire profonde</strong></p>
+                    <ul>
+                        <li>Stimule la production de collagène</li>
+                        <li>Accélère la réparation cutanée</li>
+                        <li>Améliore l'élasticité de la peau</li>
+                        <li>Réduit les signes du vieillissement</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <h3>Massage Thermique</h3>
+                    <p><strong>Activation de la circulation</strong></p>
+                    <ul>
+                        <li>Température optimale 40-45°C</li>
+                        <li>Améliore l'absorption des soins</li>
+                        <li>Détend les tensions faciales</li>
+                        <li>Donne un éclat immédiat</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Technologie Intelligente</h3>
+                    <p><strong>Personnalisation automatique</strong></p>
+                    <ul>
+                        <li>6 modes de traitement</li>
+                        <li>Intensité réglable</li>
+                        <li>Programmes pré-définis</li>
+                        <li>Utilisation simple et intuitive</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comment ça marche -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comment utiliser RejuvaSculpt Pro™ ?</h2>
+                <p>Seulement 15 minutes par jour pour des résultats spectaculaires</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Nettoyez votre visage</h3>
+                    <p>Appliquez un gel conducteur ou votre sérum habituel</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Choisissez votre mode</h3>
+                    <p>Sélectionnez parmi 6 programmes selon vos besoins</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Massez en douceur</h3>
+                    <p>Mouvements ascendants sur tout le visage et le cou</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Admirez le résultat</h3>
+                    <p>Peau plus ferme et lumineuse immédiatement</p>
+                </div>
+            </div>
+            
+            <div class="video-section">
+                <h3>Regardez la démonstration</h3>
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <p>Vidéo : Comment utiliser RejuvaSculpt Pro™ en 15 minutes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avant/Après -->
+    <section class="before-after">
+        <div class="container">
+            <div class="section-header">
+                <h2>Résultats Réels de Nos Clientes</h2>
+                <p>Transformations en seulement 30 jours d'utilisation</p>
+            </div>
+            
+            <div class="results-grid">
+                <div class="result-item">
+                    <h4>Sarah, 42 ans - Paris</h4>
+                    <div class="before-after-images">
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b1e5?w=300&h=300&fit=crop&crop=face" alt="Avant">
+                            <span class="label">Avant</span>
+                        </div>
+                        <div class="arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=300&h=300&fit=crop&crop=face" alt="Après">
+                            <span class="label">Après 30 jours</span>
+                        </div>
+                    </div>
+                    <p>"Incroyable ! Mon ovale du visage s'est redessiné et mes rides ont diminué de moitié."</p>
+                </div>
+                
+                <div class="result-item">
+                    <h4>Marie, 38 ans - Lyon</h4>
+                    <div class="before-after-images">
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=300&h=300&fit=crop&crop=face" alt="Avant">
+                            <span class="label">Avant</span>
+                        </div>
+                        <div class="arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=300&h=300&fit=crop&crop=face" alt="Après">
+                            <span class="label">Après 30 jours</span>
+                        </div>
+                    </div>
+                    <p>"Ma peau est plus ferme et plus lumineuse. Je paraît 10 ans de moins !"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ce que disent nos 12,847 clientes satisfaites</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"J'ai testé beaucoup d'appareils mais RejuvaSculpt Pro est le seul qui m'a donné des résultats visibles dès la première semaine. Mes pattes d'oie ont quasiment disparu !"</p>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" alt="">
+                        <div>
+                            <strong>Claire M.</strong>
+                            <span>Vérifié ✓</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Après 3 semaines d'utilisation, mon mari m'a demandé si j'avais fait quelque chose de nouveau ! L'effet lifting est bluffant."</p>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=60&h=60&fit=crop&crop=face" alt="">
+                        <div>
+                            <strong>Isabelle L.</strong>
+                            <span>Vérifié ✓</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Je recommande à 200% ! Fini les injections coûteuses. Pour 149€, j'ai un appareil professionnel à vie. C'est un investissement fantastique."</p>
+                    <div class="author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b1e5?w=60&h=60&fit=crop&crop=face" alt="">
+                        <div>
+                            <strong>Sophie R.</strong>
+                            <span>Vérifié ✓</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparaison -->
+    <section class="comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pourquoi choisir RejuvaSculpt Pro™ ?</h2>
+                <p>Comparaison avec les alternatives coûteuses</p>
+            </div>
+            
+            <div class="comparison-table">
+                <div class="comparison-header">
+                    <div class="column"></div>
+                    <div class="column highlight">
+                        <h3>RejuvaSculpt Pro™</h3>
+                        <div class="price">149€</div>
+                    </div>
+                    <div class="column">
+                        <h3>Institut de beauté</h3>
+                        <div class="price">1200€/an</div>
+                    </div>
+                    <div class="column">
+                        <h3>Injections</h3>
+                        <div class="price">800€/6mois</div>
+                    </div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="feature">Technologie microcourants</div>
+                    <div class="value highlight"><i class="fas fa-check"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="feature">Lumière LED thérapeutique</div>
+                    <div class="value highlight"><i class="fas fa-check"></i></div>
+                    <div class="value"><i class="fas fa-check"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="feature">Utilisation à domicile</div>
+                    <div class="value highlight"><i class="fas fa-check"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="feature">Pas d'effets secondaires</div>
+                    <div class="value highlight"><i class="fas fa-check"></i></div>
+                    <div class="value"><i class="fas fa-check"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="feature">Résultats durables</div>
+                    <div class="value highlight"><i class="fas fa-check"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                    <div class="value"><i class="fas fa-times"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgence et rareté -->
+    <section class="urgency">
+        <div class="container">
+            <div class="urgency-content">
+                <h2><i class="fas fa-exclamation-triangle"></i> Offre Limitée : Plus que 47 unités !</h2>
+                <p>Cette promotion exceptionnelle se termine dans :</p>
+                <div class="countdown-timer">
+                    <div class="time-unit">
+                        <span class="number" id="hours">02</span>
+                        <span class="label">heures</span>
+                    </div>
+                    <div class="time-unit">
+                        <span class="number" id="minutes">47</span>
+                        <span class="label">minutes</span>
+                    </div>
+                    <div class="time-unit">
+                        <span class="number" id="seconds">33</span>
+                        <span class="label">secondes</span>
+                    </div>
+                </div>
+                <p class="warning">⚠️ Après expiration, le prix remontera à 298€</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commande -->
+    <section id="order" class="order">
+        <div class="container">
+            <div class="section-header">
+                <h2>Commandez votre RejuvaSculpt Pro™ maintenant</h2>
+                <p>Livraison gratuite • Garantie 30 jours • Paiement sécurisé</p>
+            </div>
+            
+            <div class="order-content">
+                <div class="product-summary">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=400&fit=crop" alt="RejuvaSculpt Pro">
+                    <h3>RejuvaSculpt Pro™</h3>
+                    <ul class="included">
+                        <li><i class="fas fa-check"></i> Appareil RejuvaSculpt Pro™</li>
+                        <li><i class="fas fa-check"></i> Chargeur USB-C</li>
+                        <li><i class="fas fa-check"></i> Manuel d'utilisation</li>
+                        <li><i class="fas fa-check"></i> Guide des 6 programmes</li>
+                        <li><i class="fas fa-check"></i> Garantie 2 ans</li>
+                    </ul>
+                </div>
+                
+                <div class="order-form">
+                    <div class="price-recap">
+                        <div class="price-line">
+                            <span>RejuvaSculpt Pro™</span>
+                            <span class="old-price">298€</span>
+                        </div>
+                        <div class="price-line discount">
+                            <span>Remise -50%</span>
+                            <span class="discount-amount">-149€</span>
+                        </div>
+                        <div class="price-line total">
+                            <span><strong>Total aujourd'hui</strong></span>
+                            <span class="final-price"><strong>149€</strong></span>
+                        </div>
+                        <div class="shipping">
+                            <span>Livraison</span>
+                            <span class="free">Gratuite</span>
+                        </div>
+                    </div>
+                    
+                    <form class="order-form-inputs">
+                        <div class="form-group">
+                            <label>Prénom *</label>
+                            <input type="text" required placeholder="Votre prénom">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Nom *</label>
+                            <input type="text" required placeholder="Votre nom">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" required placeholder="votre@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Téléphone *</label>
+                            <input type="tel" required placeholder="06 XX XX XX XX">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Adresse *</label>
+                            <input type="text" required placeholder="Votre adresse complète">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Code postal *</label>
+                                <input type="text" required placeholder="75000">
+                            </div>
+                            <div class="form-group">
+                                <label>Ville *</label>
+                                <input type="text" required placeholder="Paris">
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-order">
+                            <i class="fas fa-lock"></i> Commander maintenant - 149€
+                        </button>
+                        
+                        <div class="security-badges">
+                            <img src="https://via.placeholder.com/80x30/green/white?text=SSL" alt="SSL">
+                            <img src="https://via.placeholder.com/80x30/blue/white?text=VISA" alt="Visa">
+                            <img src="https://via.placeholder.com/80x30/red/white?text=MC" alt="Mastercard">
+                            <img src="https://via.placeholder.com/80x30/yellow/black?text=PayPal" alt="PayPal">
+                        </div>
+                        
+                        <p class="guarantee-text">
+                            <i class="fas fa-shield-alt"></i> <strong>Garantie 30 jours satisfait ou remboursé</strong><br>
+                            Si vous n'êtes pas entièrement satisfaite, retournez-nous l'appareil pour un remboursement complet.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Questions Fréquentes</h2>
+            </div>
+            
+            <div class="faq-items">
+                <div class="faq-item">
+                    <h4>Est-ce que RejuvaSculpt Pro™ est sans danger ?</h4>
+                    <p>Oui, absolument. RejuvaSculpt Pro™ utilise des microcourants de très faible intensité, similaires à ceux utilisés en institut professionnel. Il n'y a aucun effet secondaire et l'appareil est certifié CE.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Combien de temps avant de voir les résultats ?</h4>
+                    <p>La plupart de nos clientes observent une amélioration dès les premiers jours. Les résultats optimaux apparaissent après 4 semaines d'utilisation régulière (15 min/jour).</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Puis-je utiliser l'appareil avec mes soins habituels ?</h4>
+                    <p>Oui ! RejuvaSculpt Pro™ améliore même l'absorption de vos crèmes et sérums. Appliquez votre soin avant l'utilisation pour un effet décuplé.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Quelle est la durée de vie de l'appareil ?</h4>
+                    <p>RejuvaSculpt Pro™ est conçu pour durer des années. La batterie rechargeable offre 2h d'autonomie et l'appareil est garanti 2 ans.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Puis-je vraiment récupérer mon argent si je ne suis pas satisfaite ?</h4>
+                    <p>Absolument ! Nous offrons une garantie 30 jours satisfait ou remboursé. Si vous n'êtes pas entièrement satisfaite, retournez l'appareil pour un remboursement complet, sans question.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RejuvaSculpt Pro™</h3>
+                    <p>La révolution anti-âge à domicile</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: support@rejuvasculpt.com</p>
+                    <p>Tél: 01 XX XX XX XX</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Garanties</h4>
+                    <p>✓ Satisfait ou remboursé 30 jours</p>
+                    <p>✓ Garantie produit 2 ans</p>
+                    <p>✓ Livraison gratuite</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 RejuvaSculpt Pro™. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">CGV</a>
+                    <a href="#">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
